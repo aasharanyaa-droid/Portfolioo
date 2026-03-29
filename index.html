@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#333;
+}
+
+header{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#000;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ccc;
+}
+
+/* Hero Section */
+.hero{
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(to right,#000,#444);
+color:white;
+}
+
+.hero h2{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+margin:15px 0;
+}
+
+/* Sections */
+section{
+padding:40px;
+margin:20px;
+background:white;
+border-radius:8px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+transition:transform 0.3s;
+}
+
+section:hover{
+transform:scale(1.02);
+}
+
+/* Skills */
+.skills ul{
+list-style:none;
+padding:0;
+}
+
+.skills li{
+background:#222;
+color:white;
+padding:8px;
+margin:5px 0;
+border-radius:5px;
+}
+
+/* Buttons */
+button{
+padding:10px 20px;
+background:#111;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#333;
+}
+
+/* Projects */
+#projects h3{
+color:#111;
+margin-top:20px;
+}
+
+/* Footer */
+footer{
+text-align:center;
+padding:15px;
+background:#000;
+color:white;
+}
+
+/* Responsive */
+@media (max-width:768px){
+section{
+margin:10px;
+padding:20px;
+}
+
+nav a{
+display:block;
+margin:10px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sharanya Anil</h1>
+<p>Student | Beginner Web Developer</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Hello, I'm Sharanya 👋</h2>
+<p></p>
+<a href="#projects">
+<button>View My Work</button>
+</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am a passionate Computer Science student at Vimal Jyothy Engineering College with a strong interest in web development and programming. 
+I have demonstrated leadership as the Head Girl of my school and represented Chinmaya Vidyalaya Payyanur in Kannur Sahodaya events for three consecutive years.
+</p>
+
+<p>
+I enjoy building creative and meaningful projects that solve real-life problems. I am constantly learning new technologies and striving to improve my technical and problem-solving skills.
+</p>
+</section>
+
+<section id="skills" class="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>C Programming</li>
+<li>Python Programming</li>
+<li>SQL</li>
+<li>Basic Linux Commands</li>
+<li>Microsoft Office</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<h3>Personal Reminder Hub Website</h3>
+<p>
+Developed a prototype web application that allows users to store personal documents and automatically receive reminders before renewal dates.
+The system focuses on improving organization, reducing missed deadlines, and enhancing user convenience.
+</p>
+<p><strong>Technologies Used:</strong> HTML, CSS</p>
+
+<h3>Simple Harmonic Motion Experiment</h3>
+<p>
+Studied the concept of Simple Harmonic Motion (SHM), which describes periodic motion about an equilibrium position.
+Analyzed the relationship between displacement, velocity, acceleration, and time in oscillatory systems.
+</p>
+
+</section>
+
+<section id="education">
+<h2>Education & Achievements</h2>
+
+<h3>Chinmaya Vidyalaya, Payyanur</h3>
+<p>Completed Secondary and Higher Secondary education.</p>
+
+<h3>Head Girl (2023–2024)</h3>
+<p>Led student activities and represented the student body.</p>
+
+<h3>Kannur Sahodaya Representation</h3>
+<p>Represented school for 3 consecutive years.</p>
+
+</section>
+
+<section id="certificates">
+<h2>Certificates</h2>
+
+<h3>NASSCOM Digital 101</h3>
+<p>Focused on digital skills and emerging technologies.</p>
+
+<h3>Infosys Springboard</h3>
+<p>Gained knowledge in technical and problem-solving skills.</p>
+
+</section>
+
+<section id="whyme">
+<h2>Why Me?</h2>
+<p>
+✔ Strong leadership experience as Head Girl<br>
+✔ Quick learner with a passion for technology<br>
+✔ Good communication and teamwork skills<br>
+✔ Dedicated to continuous improvement
+</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: aasharanyaa@gmail.com</p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/sharanya-anil-74b92b379/">My LinkedIn</a></p>
+
+<button onclick="alert('Thank you for visiting my portfolio!')">
+Click Me
+</button>
+</section>
+
+<footer>
+<p>© 2026 Sharanya Anil</p>
+</footer>
+
+<script>
+let text = "Aspiring Web Developer | Tech Enthusiast";
+let i = 0;
+
+function typing(){
+if(i < text.length){
+document.querySelector(".hero p").innerHTML += text.charAt(i);
+i++;
+setTimeout(typing,50);
+}
+}
+
+document.querySelector(".hero p").innerHTML="";
+typing();
+</script>
+
+</body>
+</html>
